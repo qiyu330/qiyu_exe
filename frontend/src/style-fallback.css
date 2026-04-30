@@ -1,0 +1,104 @@
+/* Fallback styles for browsers that don't support CSS variables */
+/* This file provides static color values as a fallback */
+
+/* Map Theme Fallback Styles */
+.map-theme-active .map-container {
+  background: linear-gradient(135deg, #e8f4f8 0%, #f0f8ff 100%);
+}
+
+.map-theme-active .map-header {
+  background: linear-gradient(135deg, rgb(134 227 31 /85%), rgb(11 129 241/85%) 100%);
+  border-bottom: 1px solid #b3d9f2;
+  box-shadow: 0 2px 12px rgba(64, 158, 255, 0.1);
+}
+
+.map-theme-active .weather-info,
+.map-theme-active .weather-temp,
+.map-theme-active .header-title,
+.map-theme-active .time-info,
+.map-theme-active .time {
+  color: #ffffff;
+}
+
+.map-theme-active .overlay-panel {
+  background: linear-gradient(181deg, rgb(44, 225, 81) 0%, rgb(255, 96, 7) 100%);
+  border: 1px solid #b3d9f2;
+  box-shadow: 0 4px 16px rgba(64, 158, 255, 0.1);
+}
+
+.map-theme-active .panel-header {
+  color: #1e5a8e;
+  border-bottom: 2px solid #1890ff;
+}
+
+.map-theme-active .panel-header::before {
+  background: #1890ff;
+}
+
+.map-theme-active .stat-card {
+  background: #ffffff;
+  border: 1px solid #d9ecff;
+  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.1);
+}
+
+.map-theme-active .chart-box {
+  background: #ffffff;
+  border: 1px solid #d9ecff;
+  box-shadow: 0 4px 12px rgba(64, 158, 255, 0.1);
+}
+
+.map-theme-active .stat-item {
+  background: #ffffff;
+  border: 1px solid #d9ecff;
+  box-shadow: 0 2px 6px rgba(64, 158, 255, 0.1);
+}
+
+.map-theme-active .alert-list {
+  background: #ffffff;
+  border: 1px solid #d9ecff;
+  box-shadow: 0 2px 8px rgba(64, 158, 255, 0.1);
+}
+
+.map-theme-active .list-title {
+  border-bottom: 1px solid #d9ecff;
+}
+
+.map-theme-active .list-item {
+  border-bottom: 1px solid #d9ecff;
+}
+
+.map-theme-active .list-item:hover {
+  background-color: #f0f9ff;
+  border-radius: 4px;
+}
+
+.map-theme-active .text-value-blue {
+  color: #1890ff;
+}
+
+.map-theme-active .text-value-green {
+  color: #52c41a;
+}
+
+.map-theme-active .text-value-red {
+  color: #ff4d4f;
+}
+
+.map-theme-active .text-secondary-gray {
+  color: #606266;
+}
+
+.map-theme-active .map-tools :deep(.el-button--primary) {
+  background-color: #1890ff;
+  border-color: #1890ff;
+}
+
+.map-theme-active .map-tools :deep(.el-button--primary:hover) {
+  background-color: #40a9ff;
+  border-color: #40a9ff;
+}
+
+.map-theme-active .map-tools :deep(.el-button--primary:active) {
+  background-color: #096dd9;
+  border-color: #096dd9;
+}
